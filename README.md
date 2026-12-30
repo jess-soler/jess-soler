@@ -7,5 +7,4 @@
 - 📫 My LinkedIn: https://www.linkedin.com/in/jess-soler/
 - ⚡ Fun fact: I am a stay-at-home mom and I like to play the drums.
 
-“If you think it's simple, then you have misunderstood the problem.” 
-— Bjarne Stroustrup, Creator of C++
+
